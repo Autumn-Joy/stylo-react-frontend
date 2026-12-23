@@ -1,16 +1,24 @@
-# React + Vite
+# Stylo in React
+> Learning Challenge: Refactor Capstone Frontend from Vue into React (Without AI-generating the code)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is for learning key concepts of React by refactoring the Stylo frontend from Vue into React.
 
-Currently, two official plugins are available:
+## About Stylo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Stylo was my WGU capstone project, an inventory web application built in Spring Boot and Vue.js.
 
-## React Compiler
+It manages pens and parts of pens, allowing users to (1) create, edit or delete entries for inventory tracking; (2) associate pens with specific parts or vice-versa for project planning; (3) view basic reports about total pen and parts inventory.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Developer setup
 
-## Expanding the ESLint configuration
+Install dependencies
+```
+npm install
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Run server
+```
+npm run dev
+```
+
+
